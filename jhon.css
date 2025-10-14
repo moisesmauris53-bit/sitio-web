@@ -1,0 +1,170 @@
+/* 🔄 Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f4f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 🧭 Encabezado */
+header {
+  background: linear-gradient(to right, #023e8a, #0077b6);
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  font-size: 1.2rem;
+}
+
+/* 📦 Contenedor horizontal centrado */
+.propiedades {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;       /* Centra las tarjetas horizontalmente */
+  align-items: stretch;
+  gap: 2rem;
+  overflow-x: auto;
+  padding: 2rem;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+
+
+/* 🎞️ Animación de entrada */
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* 🏢 Tarjeta individual */
+.propiedad {
+  flex: 0 0 320px;
+  scroll-snap-align: start;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  animation: fadeInUp 0.8s ease forwards;
+  opacity: 0;
+  transform: translateY(30px);
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+/* 🖼️ Imagen principal */
+.propiedad img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+}
+
+/* 🏷️ Etiqueta dinámica */
+.etiqueta {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background-color: #ffb703;
+  color: #000;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+  font-weight: bold;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+/* 📝 Título y descripción */
+.propiedad h2 {
+  font-size: 1.6rem;
+  margin: 1rem;
+  color: #0077b6;
+}
+
+.propiedad p {
+  margin: 0 1rem 1.5rem;
+  font-size: 1rem;
+  color: #555;
+}
+
+/* 📋 Lista de detalles */
+.detalles {
+  list-style: none;
+  margin: 1rem;
+  padding: 0;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+.detalles li {
+  margin-bottom: 0.5rem;
+}
+
+/* 🖼️ Galería de imágenes */
+.galeria {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.galeria img {
+  width: calc(33.333% - 1rem);
+  max-width: 180px;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+}
+
+/* 🔘 Botón de acción */
+.propiedad a {
+  display: block;
+  text-align: center;
+  background-color: #00b4d8;
+  color: white;
+  padding: 0.75rem;
+  text-decoration: none;
+  font-weight: bold;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+  transition: background-color 0.3s ease;
+}
+
+.propiedad a:hover {
+  background-color: #0096c7;
+}
+
+/* 📍 Pie de página */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #023e8a;
+  color: white;
+  font-size: 0.9rem;
+}

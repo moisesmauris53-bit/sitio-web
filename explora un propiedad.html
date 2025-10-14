@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explora Propiedades | Bienes Raíces</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <header>
+    <h1>Explore Properties</h1>
+    <p>Find your ideal space: beach, city, or office</p>
+  </header>
+
+  <section class="filtros">
+    <label for="tipo">Filter by type:</label>
+    <select id="tipo" onchange="filtrarPropiedades()">
+      <option value="todos">everything</option>
+      <option value="playa">Beach House</option>
+      <option value="oficina">Offices</option>
+      <option value="casa">Urban House</option>
+      <option value="apartamento">Apartment</option>
+    </select>
+  </section>
+
+  <main class="galeria">
+    <section class="propiedad playa">
+      <img src="imagenes/casa en la playa.jpg" alt="Casa en la playa" />
+      <h2>Beach House</h2>
+      <p>Relax by the sea with this beautiful coastal property.</p>
+      <a href="casas en la playa.html">View more</a>
+    </section>
+
+    <section class="propiedad oficina">
+      <img src="imagenes/oficinas.jpeg" alt="Oficinas modernas" />
+      <h2>Offices</h2>
+      <p>Modern and functional corporate spaces for your company.</p>
+      <a href="oficinas hu.html">View more</a>
+    </section>
+
+    <section class="propiedad casa">
+      <img src="imagenes/casa moderna.jpg" alt="Casa familiar" />
+      <h2>Urban House</h2>
+      <p>Live in the city with comfort and style.</p>
+      <a href="urban house.html">View more</a>
+    </section>
+
+    <section class="propiedad apartamento">
+      <img src="imagenes/apartamento fg.jpg" alt="Apartamento moderno" />
+      <h2>Apartment</h2>
+      <p>Modern apartments with excellent location and services.</p>
+      <a href="apartamento.html">View more</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Real Estate. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
